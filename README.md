@@ -25,8 +25,8 @@ You need Python 3.10+, [Ollama](https://ollama.com), 8 GB RAM
 and about 3 GB of free disk space.
 
 ```bash
-git clone [REPLACE WITH REPOSITORY LINK]
-cd offline-document-assistant
+git clone https://github.com/urvashixo/reducate.git
+cd reducate
 python -m venv .venv
 # Windows:      .venv\Scripts\activate
 # Mac / Linux:  source .venv/bin/activate
@@ -50,8 +50,8 @@ You need only [Docker](https://docs.docker.com/get-docker/) and about 4 GB of
 free disk space (models are downloaded once into a volume).
 
 ```bash
-git clone [REPLACE WITH REPOSITORY LINK]
-cd offline-document-assistant
+git clone https://github.com/urvashixo/reducate.git
+cd reducate
 docker compose up -d
 ```
 
