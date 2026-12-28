@@ -1,0 +1,8 @@
+.venv/
+__pycache__/
+.git/
+results/
+sy1uscit270826.pdf
+smoke_test.py
+*.md
+!README.md

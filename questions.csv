@@ -1,0 +1,26 @@
+﻿id,type,question,expected_answer,expected_page
+1,easy,What is the code for Programming for Problem Solving (theory)?,ICT-101T,10
+2,easy,What is the code for System Modeling Techniques – I?,ICT-107,10
+3,easy,What is the code for Electricity and Magnetism?,ICT-109,10
+4,easy,What is the code for Engineering Mechanics?,ICT-119,10
+5,easy,What is the code for Environmental Studies (theory)?,EM-117T,10
+6,easy,What is the code for Engineering Chemistry (theory)?,ICT-102T,11
+7,easy,What is the code for Programming in Python (theory)?,ICT-116T,11
+8,easy,What is the code for Workshop Technology?,ICT-126,11
+9,easy,Which subject has the code ICT-104?,Probability and Stochastic Processes for Engineers,11
+10,easy,Which subject has the code ICT-122?,Introduction to Manufacturing Process,11
+11,hard,How many credits is Communication Skills?,3,24
+12,hard,How many credits is Probability and Stochastic Processes for Engineers?,4,33
+13,hard,"In non-NUES papers, how many marks are for Teachers Continuous Evaluation?",40,15
+14,hard,"In non-NUES papers, how many marks is the term-end exam?",60,15
+15,hard,What are the minimum credits for the B.Tech. degree?,160,13
+16,hard,How many questions are in the term-end question paper?,9,15
+17,hard,Which question is compulsory?,Question 1,15
+18,hard,How many marks does each unit carry?,12,15
+19,hard,What does NUES mean for a paper?,No term-end examination is held,5
+20,hard,What are the codes of the two bridge courses for lateral entry students?,BC-001 (Mathematics) and BC-002 (Programming in C),12
+21,absent,What is the tuition fee per semester for B.Tech. CSE?,Not found in the document.,
+22,absent,What is the minimum attendance required to sit the term-end exams?,Not found in the document.,
+23,absent,How many seats are there in B.Tech. Information Technology?,Not found in the document.,
+24,absent,On what date do the first semester term-end exams begin?,Not found in the document.,
+25,absent,What was the average placement package for CSE graduates?,Not found in the document.,
